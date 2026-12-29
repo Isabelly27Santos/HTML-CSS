@@ -8,7 +8,7 @@ Estudando a linguagem HTML e CSS pelo canal <a href="https://www.youtube.com/@cu
 
 Site desenvolvido do zero para um hospital veterinário. Uso de HTML5, CSS3 e JavaScript, com foco em estruturação semântica, estilização, responsividade, manipulação do DOM e interatividade. Também utilizei bibliotecas externas como Font Awesome para ícones, Google Fonts para tipografia e Lottie para animações.
 
-- Site <a href="https://isabelly27santos.github.io/HTML-CSS/Quatro-Patas/index.html" target="_blank">Clínica Veterinária Quatro Patas</a>
+- Site <a href="https://isabelly27santos.github.io/Clinica-Veterinaria-Quatro-Patas/index.html" target="_blank">Clínica Veterinária Quatro Patas</a>
 
 
  ### ✨Outros Projetos
