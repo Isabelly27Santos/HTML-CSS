@@ -3,46 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta
-        name="description"
-        content="Quatro Patas: hospital veterinário com atendimento humanizado, profissionais dedicados e muito carinho pelo seu pet."
-    >
+    <meta name="description" content="Quatro Patas: hospital veterinário com atendimento humanizado, profissionais dedicados e muito carinho pelo seu pet.">
+    <meta name="theme-color" content="#568667">
 
     <title>Quatro Patas | Hospital Veterinário</title>
 
     <link rel="icon" href="imagens/logo-header.png" type="image/png">
 
-    <!-- Fontes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
-    >
-
-    <!-- Ícones -->
-    <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
-        referrerpolicy="no-referrer"
-    >
-
-    <!-- Estilos -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="style.css">
 
-    <!-- Scripts -->
-    <script
-        type="module"
-        src="https://cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-wc@latest/dist/dotlottie-wc.js"
-    ></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-wc@latest/dist/dotlottie-wc.js"></script>
     <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <div id="dimensoes-janela" aria-hidden="true"></div>
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
 
-    <!-- Cabeçalho -->
     <header class="cabecalho">
         <a class="identidade" href="#inicio" aria-label="Quatro Patas - Página inicial">
             <img class="logo-header" src="imagens/logo-header.png" alt="">
@@ -50,24 +31,16 @@
         </a>
 
         <div class="acoes-cabecalho">
-            <button class="botao-agendar-consulta" type="button">Agendar consulta</button>
+            <button class="botao-agendar-consulta" type="button" data-tipo="consulta">Agendar consulta</button>
 
-            <button
-                class="botao-menu"
-                type="button"
-                aria-label="Abrir menu"
-                aria-expanded="false"
-                aria-controls="menu-principal"
-            >
+            <button class="botao-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
                 <i class="fa-solid fa-bars" aria-hidden="true"></i>
             </button>
         </div>
     </header>
 
-    <!-- Navegação -->
     <nav class="menu-principal" id="menu-principal" aria-label="Menu principal">
         <ul class="menu">
-
             <li class="item-menu">
                 <a href="#sobre-nos">O QUATRO PATAS</a>
             </li>
@@ -92,7 +65,6 @@
                             <li><a href="#">Urina</a></li>
                         </ul>
                     </li>
-
                     <li class="linha">
                         <a href="#">EXAMES DE IMAGEM</a>
                         <ul class="submenu-interno">
@@ -113,9 +85,9 @@
             <li class="item-menu dropdown">
                 <a href="#">HOSPITAIS</a>
                 <ul class="submenu">
-                    <li><a href="#unidades">Tatuapé</a></li>
-                    <li><a href="#unidades">Moema</a></li>
-                    <li><a href="#unidades">Santo Amaro</a></li>
+                    <li><a href="#unidade-tatuape">Tatuapé</a></li>
+                    <li><a href="#unidade-moema">Moema</a></li>
+                    <li><a href="#unidade-santo-amaro">Santo Amaro</a></li>
                 </ul>
             </li>
 
@@ -165,44 +137,27 @@
             </li>
 
             <li class="item-menu">
-                <a href="#blogs">BLOG</a>
+                <a href="#blog">BLOG</a>
             </li>
 
             <li class="item-menu">
-                <a href="#faleconosco">CONTATO</a>
+                <a href="#fale-conosco">CONTATO</a>
             </li>
-
         </ul>
     </nav>
 
-    <main>
+    <main id="conteudo">
 
-        <!-- Hero -->
         <section class="hero" id="inicio">
-
             <div class="foto-sobre">
-                <dotlottie-wc
-                    src="imagens/animacao.lottie"
-                    autoplay
-                    loop
-                    aria-hidden="true"
-                ></dotlottie-wc>
-
-                <img
-                    class="foto-veterinaria"
-                    src="imagens/vet-quem-somos.png"
-                    alt="Veterinária cuidando de um cachorro"
-                    fetchpriority="high"
-                >
-
+                <dotlottie-wc src="imagens/animacao.lottie" autoplay loop aria-hidden="true"></dotlottie-wc>
+                <img class="foto-veterinaria" src="imagens/vet-quem-somos.png" alt="Veterinária cuidando de um cachorro" fetchpriority="high">
                 <div class="degrade" aria-hidden="true"></div>
             </div>
 
             <div class="texto-hero">
                 <span class="subtitulo-section">Cuidado que vem do coração</span>
-
                 <h1 class="titulo1">Quatro Patas: cuidado e amor em cada passo do seu pet!</h1>
-
                 <p>
                     Um hospital veterinário completo, com profissionais dedicados,
                     atendimento humanizado e muito amor, carinho e cuidado em cada
@@ -210,45 +165,37 @@
                 </p>
             </div>
 
-            <!-- Cards (desktop) -->
             <div class="cards-agendamento">
-                <button class="card-agendar" type="button">
+                <button class="card-agendar" type="button" data-tipo="consulta">
                     <span class="circle" aria-hidden="true">
                         <i class="fa-solid fa-user-doctor iagendar"></i>
                     </span>
                     <span class="texto-card">Agendar<br>consulta</span>
-                    <span class="seta-card" aria-hidden="true">
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </span>
+                    <i class="fa-solid fa-arrow-right seta-card" aria-hidden="true"></i>
                 </button>
 
-                <button class="card-agendar" type="button">
+                <button class="card-agendar" type="button" data-tipo="exame">
                     <span class="circle" aria-hidden="true">
                         <i class="fa-solid fa-vial iagendar"></i>
                     </span>
                     <span class="texto-card">Agendar<br>exame</span>
-                    <span class="seta-card" aria-hidden="true">
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </span>
+                    <i class="fa-solid fa-arrow-right seta-card" aria-hidden="true"></i>
                 </button>
             </div>
 
-            <!-- Botões (mobile e tablet) -->
             <div class="buttons-agendamento">
-                <button class="button-agendar" type="button">Agendar consulta</button>
-                <button class="button-agendar exame" type="button">Agendar exame</button>
+                <button class="button-agendar" type="button" data-tipo="consulta">Agendar consulta</button>
+                <button class="button-agendar exame" type="button" data-tipo="exame">Agendar exame</button>
             </div>
 
             <p class="sub-texto-hero">
                 <i class="fa-regular fa-clock" aria-hidden="true"></i>
                 Ao seu lado, inclusive nas emergências 24h.
             </p>
-
         </section>
 
-        <!-- Serviços -->
-        <section class="cards-servicos">
-            <h2 class="subtitulo-section">Como podemos ajudar?</h2>
+        <section class="cards-servicos" aria-labelledby="titulo-ajuda">
+            <h2 class="subtitulo-section" id="titulo-ajuda">Como podemos ajudar?</h2>
 
             <ul class="lista-servicos">
                 <li><i class="fa-solid fa-stethoscope" aria-hidden="true"></i><p>Consultas</p></li>
@@ -260,27 +207,20 @@
             </ul>
         </section>
 
-        <!-- Sobre nós -->
-        <section class="sobre-nos" id="sobre-nos">
-
+        <section class="sobre-nos" id="sobre-nos" aria-labelledby="titulo-sobre">
             <div class="sobre-cabecalho">
                 <span class="subtitulo-section">Conheça a Quatro Patas</span>
-                <h2 class="titulo1">Cuidado, amor e bem-estar para o seu pet</h2>
+                <h2 class="titulo1" id="titulo-sobre">Cuidado, amor e bem-estar para o seu pet</h2>
             </div>
 
             <div class="shape-shadow">
                 <div class="animated-shape">
-                    <img
-                        src="imagens/sobre-nos.png"
-                        alt="Veterinária segurando cachorro"
-                        loading="lazy"
-                    >
+                    <img src="imagens/sobre-nos.png" alt="Veterinária segurando cachorro" loading="lazy">
                 </div>
             </div>
 
             <div class="sobre-conteudo">
                 <p class="destaque-sobre">Um espaço pensado para acolher pets e tutores.</p>
-
                 <p class="texto-sobre">
                     Nossa missão é promover a saúde e a qualidade de vida dos animais.
                     Unimos conhecimento veterinário, escuta atenta e carinho para oferecer
@@ -296,11 +236,9 @@
                 </ul>
             </div>
 
-            <button class="button-agendar botao-saiba-mais" type="button">Saiba mais</button>
-
+            <a class="button-agendar botao-saiba-mais" href="#servicos">Saiba mais</a>
         </section>
 
-        <!-- Métricas (contadores animados pelo JS) -->
         <section class="metricas" aria-label="Nossos números">
             <ul class="lista-metricas">
                 <li class="card-metricas">
@@ -308,19 +246,16 @@
                     <span class="contador" data-valor="8">0</span>
                     <span class="rotulo-metrica">Anos de experiência</span>
                 </li>
-
                 <li class="card-metricas">
                     <i class="fa-solid fa-dog imetricas" aria-hidden="true"></i>
                     <span class="contador" data-valor="100000" data-sufixo="+">0</span>
                     <span class="rotulo-metrica">Pets felizes</span>
                 </li>
-
                 <li class="card-metricas">
                     <i class="fa-solid fa-stethoscope imetricas" aria-hidden="true"></i>
                     <span class="contador" data-valor="80000" data-sufixo="+">0</span>
                     <span class="rotulo-metrica">Clientes</span>
                 </li>
-
                 <li class="card-metricas">
                     <i class="fa-solid fa-user-nurse imetricas" aria-hidden="true"></i>
                     <span class="contador" data-valor="70">0</span>
@@ -329,7 +264,1184 @@
             </ul>
         </section>
 
+        <section class="info-servicos" id="servicos" aria-labelledby="titulo-servicos">
+            <span class="subtitulo-section">Da prevenção à recuperação</span>
+            <h2 class="titulo1" id="titulo-servicos">Serviço completo para o seu pet, com a melhor qualidade</h2>
+            <p class="texto-servicos">Cuidado completo para o seu pet, com orientação próxima para você.</p>
+
+            <ul class="lista-info-servicos">
+                <li>
+                    <span class="icone-servico" aria-hidden="true"><i class="fa-solid fa-stethoscope"></i></span>
+                    <h3>Consultas clínicas e especializadas</h3>
+                    <p>Prevenção, diagnóstico e acompanhamento individualizado em cada fase da vida.</p>
+                    <a class="link-saiba-mais" href="#">Saiba mais <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </li>
+                <li>
+                    <span class="icone-servico" aria-hidden="true"><i class="fa-solid fa-syringe"></i></span>
+                    <h3>Vacinação</h3>
+                    <p>Proteção com orientação sobre o calendário de vacinas adequado ao seu pet.</p>
+                    <a class="link-saiba-mais" href="#">Saiba mais <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </li>
+                <li>
+                    <span class="icone-servico" aria-hidden="true"><i class="fa-solid fa-microscope"></i></span>
+                    <h3>Exames laboratoriais e de imagem</h3>
+                    <p>Recursos para investigar sintomas e apoiar um diagnóstico seguro e preciso.</p>
+                    <a class="link-saiba-mais" href="#">Saiba mais <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </li>
+                <li>
+                    <span class="icone-servico" aria-hidden="true"><i class="fa-solid fa-heart-pulse"></i></span>
+                    <h3>Cirurgias</h3>
+                    <p>Planejamento cuidadoso e acompanhamento antes, durante e após cada procedimento.</p>
+                    <a class="link-saiba-mais" href="#">Saiba mais <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </li>
+                <li>
+                    <span class="icone-servico" aria-hidden="true"><i class="fa-solid fa-bed"></i></span>
+                    <h3>Internação</h3>
+                    <p>Monitoramento e atenção contínua em um ambiente preparado para a recuperação.</p>
+                    <a class="link-saiba-mais" href="#">Saiba mais <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </li>
+                <li>
+                    <span class="icone-servico" aria-hidden="true"><i class="fa-solid fa-truck-medical"></i></span>
+                    <h3>Emergência 24h</h3>
+                    <p>Equipe de prontidão, todos os dias, para acolher situações que não podem esperar.</p>
+                    <a class="link-saiba-mais" href="#">Saiba mais <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </li>
+                <li>
+                    <span class="icone-servico" aria-hidden="true"><i class="fa-solid fa-bath"></i></span>
+                    <h3>Banho &amp; Tosa</h3>
+                    <p>O melhor cuidado para seu pet ficar limpinho e cheiroso como você nunca viu.</p>
+                    <a class="link-saiba-mais" href="#">Saiba mais <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </li>
+            </ul>
+        </section>
+
+        <section class="porque-resultados" aria-labelledby="titulo-porque">
+            <div class="porque">
+                <span class="subtitulo-section">Nossos diferenciais</span>
+                <h2 class="porque-titulo" id="titulo-porque">Por que nos escolher?</h2>
+                <p>
+                    Estamos sempre em busca do melhor para nossos clientes e seus pets,
+                    com atendimento humanizado e serviços de excelência.
+                </p>
+            </div>
+
+            <div class="resultados">
+                <div class="habilidade">
+                    <div class="habilidade-info">
+                        <span>Experiência dos veterinários</span>
+                        <span class="habilidade-valor">90%</span>
+                    </div>
+                    <div class="barra" role="progressbar" aria-label="Experiência dos veterinários" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progresso" data-porcentagem="90"></div>
+                    </div>
+                </div>
+
+                <div class="habilidade">
+                    <div class="habilidade-info">
+                        <span>Qualidade do serviço</span>
+                        <span class="habilidade-valor">90%</span>
+                    </div>
+                    <div class="barra" role="progressbar" aria-label="Qualidade do serviço" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progresso" data-porcentagem="90"></div>
+                    </div>
+                </div>
+
+                <div class="habilidade">
+                    <div class="habilidade-info">
+                        <span>Satisfação do seu pet</span>
+                        <span class="habilidade-valor">90%</span>
+                    </div>
+                    <div class="barra" role="progressbar" aria-label="Satisfação do seu pet" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progresso" data-porcentagem="90"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testemunhos" id="testemunhos" aria-labelledby="titulo-testemunhos" aria-roledescription="carrossel">
+            <div class="cabecalho-testemunhos">
+                <span class="subtitulo-testemunhos">Histórias reais</span>
+                <h2 class="titulo-testemunhos" id="titulo-testemunhos">Testemunhos de nossos pacientes</h2>
+            </div>
+
+            <div class="carrossel-testemunhos">
+                <button class="seta seta-esquerda" type="button" aria-label="Testemunho anterior" aria-controls="trilho-testemunhos">
+                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                </button>
+
+                <div class="janela-testemunhos" aria-live="polite">
+                    <div class="trilho-testemunhos" id="trilho-testemunhos">
+
+                        <article class="slide-testemunho" role="group" aria-roledescription="slide" aria-label="1 de 6">
+                            <img class="foto-testemunho" src="https://i.pinimg.com/736x/0d/29/cd/0d29cdf859fff8427bed735881518da4.jpg" alt="Gato Félix" loading="lazy">
+                            <div class="testemunho-info">
+                                <h3>Félix</h3>
+                                <p>
+                                    Esse é o Félix, um gatinho muito corajoso! Ele foi adotado e tem uma família linda agora.
+                                    Preocupados com o bem-estar dele, os tutores o levaram ao Quatro Patas Tatuapé para fazer
+                                    uma consulta filhote, em que recebeu todas as orientações necessárias para cuidar do novo
+                                    filhotinho. &#x1F49A; Félix já foi castrado e agora está se recuperando com todo o amor em
+                                    casa, seguindo todas as orientações da Dra. Ana Elisa, veterinária dele.
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="slide-testemunho" role="group" aria-roledescription="slide" aria-label="2 de 6">
+                            <img class="foto-testemunho" src="https://i.pinimg.com/736x/52/cb/7f/52cb7f6cb87c373fcedbb4194eed0cf1.jpg" alt="Greyhound Austin" loading="lazy">
+                            <div class="testemunho-info">
+                                <h3>Austin</h3>
+                                <p>
+                                    O Austin é esse lindo Greyhound! &#x2B50;
+                                    No réveillon ele veio até o Quatro Patas Tatuapé todo machucado, depois de achar que ia
+                                    ser legal brincar com um porco-espinho. Ficou internado durante dias na UTI, passou por
+                                    várias cirurgias para retirada de espinhos (inclusive de dentro dos pulmões e de perto do
+                                    coração) e teve que ficar com dreno torácico por mais de 3 meses. Durante esse tempo, ele
+                                    recebeu cuidados de todos os veterinários da nossa equipe, virou o xodó de todos e foi
+                                    acompanhado de perto pela Dra. Kelly e pelo Dr. André. A boa notícia é que conseguimos
+                                    tirar o último dreno torácico e demos alta para o Austin! Agora as próximas visitas serão
+                                    para vacinação, check-ups regulares e cuidar da saúde oral.
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="slide-testemunho" role="group" aria-roledescription="slide" aria-label="3 de 6">
+                            <img class="foto-testemunho" src="https://i.pinimg.com/736x/94/ae/6c/94ae6c7f8c65f88311806a46bca61f0a.jpg" alt="Cachorrinha Luna" loading="lazy">
+                            <div class="testemunho-info">
+                                <h3>Luna</h3>
+                                <p>
+                                    Oi, eu sou a Luna, uma SRD de 1 ano e meio, e vim ao Quatro Patas Santo Amaro porque estava
+                                    vomitando e com diarreia. A mamãe me trouxe rapidamente para consulta e exames. Fiz o
+                                    Perfil Pet Care Laboratorial 1, que reúne vários exames por um valor menor do que se fossem
+                                    feitos separados e traz um diagnóstico mais preciso, e fiz o exame de fezes também. O resultado
+                                    apontou giárdia. Agora já fiz o tratamento e estou linda e saudável explorando tudo por aí!
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="slide-testemunho" role="group" aria-roledescription="slide" aria-label="4 de 6">
+                            <img class="foto-testemunho" src="https://i.pinimg.com/1200x/73/74/a4/7374a4872a31c5b0e4fb65a2d0aceaca.jpg" alt="Gatinho Simba" loading="lazy">
+                            <div class="testemunho-info">
+                                <h3>Simba</h3>
+                                <p>
+                                    Oi, pessoal! Eu sou o Simba, um gatinho SRD de 1 ano, curioso e cheio de personalidade!
+                                    &#x1F431; &#x2B50; Minha família me levou ao Quatro Patas para realizar minha castração e
+                                    receber todas as orientações sobre os cuidados antes e depois do procedimento. A equipe foi
+                                    muito atenciosa comigo e explicou para a minha humana como cuidar de mim durante a
+                                    recuperação, incluindo o repouso e a administração dos medicamentos prescritos. Nos primeiros
+                                    dias, recebi muitos carinhos e fiquei bem quietinho, mas logo estava de volta às minhas
+                                    brincadeiras e sonecas favoritas. Agora estou recuperado e pronto para continuar explorando
+                                    cada cantinho da casa!
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="slide-testemunho" role="group" aria-roledescription="slide" aria-label="5 de 6">
+                            <img class="foto-testemunho" src="https://i.pinimg.com/1200x/5d/3a/41/5d3a41ee8342cfd1690a1e4033a69e92.jpg" alt="Shih-tzu Bob" loading="lazy">
+                            <div class="testemunho-info">
+                                <h3>Bob</h3>
+                                <p>
+                                    Eu sou o Bob, um Shih-tzu de 4 anos, e vim ao Quatro Patas porque estava me coçando bastante
+                                    e minha pele estava ficando vermelhinha. Minha família ficou preocupada e resolveu marcar uma
+                                    consulta para descobrir o que estava acontecendo. A veterinária examinou minha pele, conversou
+                                    com meus tutores sobre minha rotina e indicou os cuidados necessários para o meu caso. Com o
+                                    tratamento recomendado e muito carinho em casa, fui melhorando aos pouquinhos! Agora estou
+                                    muito mais confortável, curtindo meus passeios e aproveitando cada momento ao lado da minha família.
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="slide-testemunho" role="group" aria-roledescription="slide" aria-label="6 de 6">
+                            <img class="foto-testemunho" src="https://i.pinimg.com/736x/c7/73/4a/c7734a0cb00957cb92ebc27e8c415985.jpg" alt="Golden Retriever Mel" loading="lazy">
+                            <div class="testemunho-info">
+                                <h3>Mel</h3>
+                                <p>
+                                    Oi, eu sou a Mel, uma Golden Retriever de 8 meses! &#x1F436; A mamãe me trouxe ao Quatro
+                                    Patas porque estava na hora de atualizar minhas vacinas e garantir que eu continuasse
+                                    crescendo forte e saudável. Durante a consulta, a veterinária também explicou todos os
+                                    cuidados importantes dessa fase, desde a alimentação até a prevenção contra parasitas.
+                                    Ganhei muito carinho durante o atendimento e saí de lá pronta para continuar minhas
+                                    aventuras com segurança. Agora é só alegria, brincadeiras e muitos lambeijos!
+                                </p>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+                <button class="seta seta-direita" type="button" aria-label="Próximo testemunho" aria-controls="trilho-testemunhos">
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <div class="pontos-testemunhos" role="group" aria-label="Escolher testemunho"></div>
+        </section>
+
+        <section class="avaliacoes" id="avaliacoes" aria-labelledby="titulo-avaliacoes" aria-roledescription="carrossel">
+            <div class="avaliacoes-container">
+
+                <div class="avaliacoes-resumo">
+                    <h2 class="titulo-avaliacoes" id="titulo-avaliacoes">Somos 4,8 estrelas no Google!</h2>
+
+                    <div class="selo-google">
+                        <span class="logo-google" aria-hidden="true">
+                            <img src="https://img.icons8.com/color/48/google-logo.png" alt="" width="25" height="25">
+                        </span>
+                        <div>
+                            <p class="nota-google">
+                                <strong>4,8</strong>
+                                <span class="estrelas" role="img" aria-label="Nota 4,8 de 5">★★★★★</span>
+                            </p>
+                            <p class="total-google">Mais de 1.200 avaliações</p>
+                        </div>
+                    </div>
+
+                    <a class="link-google" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">
+                        Ver todas no Google
+                        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <div class="avaliacoes-carrossel">
+                    <div class="janela-avaliacoes" aria-live="polite">
+                        <ul class="trilho-avaliacoes" id="trilho-avaliacoes">
+
+                            <li class="item-avaliacao">
+                                <article class="card-avaliacao">
+                                    <header class="topo-avaliacao">
+                                        <span class="avatar-avaliacao" aria-hidden="true">MS</span>
+                                        <div class="autor-avaliacao">
+                                            <h3 class="nome-avaliacao">Mariana S.</h3>
+                                            <p class="meta-avaliacao">Tutora da Mel · Tatuapé</p>
+                                        </div>
+                                    </header>
+                                    <div class="nota-avaliacao">
+                                        <span class="estrelas" role="img" aria-label="Nota 5 de 5">★★★★★</span>
+                                        <span class="data-avaliacao">há 1 semana</span>
+                                    </div>
+                                    <blockquote class="texto-avaliacao">
+                                        <p>“Atendimento maravilhoso! Minha cachorrinha foi recebida com muito carinho. Fiquei tranquila sabendo que ela estava em boas mãos.”</p>
+                                    </blockquote>
+                                </article>
+                            </li>
+
+                            <li class="item-avaliacao">
+                                <article class="card-avaliacao">
+                                    <header class="topo-avaliacao">
+                                        <span class="avatar-avaliacao" aria-hidden="true">RM</span>
+                                        <div class="autor-avaliacao">
+                                            <h3 class="nome-avaliacao">Rafael M.</h3>
+                                            <p class="meta-avaliacao">Tutor do Thor · Moema</p>
+                                        </div>
+                                    </header>
+                                    <div class="nota-avaliacao">
+                                        <span class="estrelas" role="img" aria-label="Nota 5 de 5">★★★★★</span>
+                                        <span class="data-avaliacao">há 2 semanas</span>
+                                    </div>
+                                    <blockquote class="texto-avaliacao">
+                                        <p>“Equipe atenciosa, ambiente acolhedor e profissionais que realmente amam o que fazem. Recomendo de olhos fechados!”</p>
+                                    </blockquote>
+                                </article>
+                            </li>
+
+                            <li class="item-avaliacao">
+                                <article class="card-avaliacao">
+                                    <header class="topo-avaliacao">
+                                        <span class="avatar-avaliacao" aria-hidden="true">CR</span>
+                                        <div class="autor-avaliacao">
+                                            <h3 class="nome-avaliacao">Camila R.</h3>
+                                            <p class="meta-avaliacao">Tutora da Luna · Santo Amaro</p>
+                                        </div>
+                                    </header>
+                                    <div class="nota-avaliacao">
+                                        <span class="estrelas" role="img" aria-label="Nota 5 de 5">★★★★★</span>
+                                        <span class="data-avaliacao">há 3 semanas</span>
+                                    </div>
+                                    <blockquote class="texto-avaliacao">
+                                        <p>“Minha gatinha foi muito bem cuidada! A veterinária explicou cada detalhe do atendimento e me deixou supertranquila.”</p>
+                                    </blockquote>
+                                </article>
+                            </li>
+
+                            <li class="item-avaliacao">
+                                <article class="card-avaliacao">
+                                    <header class="topo-avaliacao">
+                                        <span class="avatar-avaliacao" aria-hidden="true">GH</span>
+                                        <div class="autor-avaliacao">
+                                            <h3 class="nome-avaliacao">Gustavo H.</h3>
+                                            <p class="meta-avaliacao">Tutor da Pipoca · Tatuapé</p>
+                                        </div>
+                                    </header>
+                                    <div class="nota-avaliacao">
+                                        <span class="estrelas" role="img" aria-label="Nota 5 de 5">★★★★★</span>
+                                        <span class="data-avaliacao">há 3 semanas</span>
+                                    </div>
+                                    <blockquote class="texto-avaliacao">
+                                        <p>“Chegamos às 3h da manhã com a Pipoca passando muito mal. Fomos atendidos na hora, com calma e competência. Salvaram nossa menina!”</p>
+                                    </blockquote>
+                                </article>
+                            </li>
+
+                            <li class="item-avaliacao">
+                                <article class="card-avaliacao">
+                                    <header class="topo-avaliacao">
+                                        <span class="avatar-avaliacao" aria-hidden="true">FA</span>
+                                        <div class="autor-avaliacao">
+                                            <h3 class="nome-avaliacao">Fernanda A.</h3>
+                                            <p class="meta-avaliacao">Tutora do Bob · Moema</p>
+                                        </div>
+                                    </header>
+                                    <div class="nota-avaliacao">
+                                        <span class="estrelas" role="img" aria-label="Nota 5 de 5">★★★★★</span>
+                                        <span class="data-avaliacao">há 1 mês</span>
+                                    </div>
+                                    <blockquote class="texto-avaliacao">
+                                        <p>“Levei meu cachorro para uma consulta e adorei a experiência. O atendimento foi rápido, cuidadoso e muito atencioso.”</p>
+                                    </blockquote>
+                                </article>
+                            </li>
+
+                            <li class="item-avaliacao">
+                                <article class="card-avaliacao">
+                                    <header class="topo-avaliacao">
+                                        <span class="avatar-avaliacao" aria-hidden="true">LM</span>
+                                        <div class="autor-avaliacao">
+                                            <h3 class="nome-avaliacao">Lucas M.</h3>
+                                            <p class="meta-avaliacao">Tutor do Simba · Santo Amaro</p>
+                                        </div>
+                                    </header>
+                                    <div class="nota-avaliacao">
+                                        <span class="estrelas" role="img" aria-label="Nota 5 de 5">★★★★★</span>
+                                        <span class="data-avaliacao">há 1 mês</span>
+                                    </div>
+                                    <blockquote class="texto-avaliacao">
+                                        <p>“Ambiente limpo e organizado, com uma equipe que trata os animais com muito amor. Meu gatinho foi muito bem recebido!”</p>
+                                    </blockquote>
+                                </article>
+                            </li>
+
+                            <li class="item-avaliacao">
+                                <article class="card-avaliacao">
+                                    <header class="topo-avaliacao">
+                                        <span class="avatar-avaliacao" aria-hidden="true">RV</span>
+                                        <div class="autor-avaliacao">
+                                            <h3 class="nome-avaliacao">Renata V.</h3>
+                                            <p class="meta-avaliacao">Tutora do Paçoca · Moema</p>
+                                        </div>
+                                    </header>
+                                    <div class="nota-avaliacao">
+                                        <span class="estrelas" role="img" aria-label="Nota 5 de 5">★★★★★</span>
+                                        <span class="data-avaliacao">há 1 mês</span>
+                                    </div>
+                                    <blockquote class="texto-avaliacao">
+                                        <p>“O banho e tosa é impecável! O Paçoca voltou cheiroso, com laço no pescoço e superfeliz. Já virou nossa rotina mensal.”</p>
+                                    </blockquote>
+                                </article>
+                            </li>
+
+                            <li class="item-avaliacao">
+                                <article class="card-avaliacao">
+                                    <header class="topo-avaliacao">
+                                        <span class="avatar-avaliacao" aria-hidden="true">JP</span>
+                                        <div class="autor-avaliacao">
+                                            <h3 class="nome-avaliacao">Juliana P.</h3>
+                                            <p class="meta-avaliacao">Tutora da Belinha · Tatuapé</p>
+                                        </div>
+                                    </header>
+                                    <div class="nota-avaliacao">
+                                        <span class="estrelas" role="img" aria-label="Nota 4 de 5">★★★★<span class="estrela-vazia">★</span></span>
+                                        <span class="data-avaliacao">há 2 meses</span>
+                                    </div>
+                                    <blockquote class="texto-avaliacao">
+                                        <p>“Fiquei muito satisfeita com o atendimento. Recebi todas as orientações necessárias para cuidar melhor da minha cachorrinha. Só a espera foi um pouco longa.”</p>
+                                    </blockquote>
+                                </article>
+                            </li>
+
+                            <li class="item-avaliacao">
+                                <article class="card-avaliacao">
+                                    <header class="topo-avaliacao">
+                                        <span class="avatar-avaliacao" aria-hidden="true">AC</span>
+                                        <div class="autor-avaliacao">
+                                            <h3 class="nome-avaliacao">André C.</h3>
+                                            <p class="meta-avaliacao">Tutor do Max · Santo Amaro</p>
+                                        </div>
+                                    </header>
+                                    <div class="nota-avaliacao">
+                                        <span class="estrelas" role="img" aria-label="Nota 5 de 5">★★★★★</span>
+                                        <span class="data-avaliacao">há 2 meses</span>
+                                    </div>
+                                    <blockquote class="texto-avaliacao">
+                                        <p>“Profissionais muito competentes e carinhosos. Meu cachorro costuma ficar nervoso no veterinário, mas se sentiu confortável aqui.”</p>
+                                    </blockquote>
+                                </article>
+                            </li>
+
+                            <li class="item-avaliacao">
+                                <article class="card-avaliacao">
+                                    <header class="topo-avaliacao">
+                                        <span class="avatar-avaliacao" aria-hidden="true">AB</span>
+                                        <div class="autor-avaliacao">
+                                            <h3 class="nome-avaliacao">Aline B.</h3>
+                                            <p class="meta-avaliacao">Tutora do Tobias · Moema</p>
+                                        </div>
+                                    </header>
+                                    <div class="nota-avaliacao">
+                                        <span class="estrelas" role="img" aria-label="Nota 5 de 5">★★★★★</span>
+                                        <span class="data-avaliacao">há 2 meses</span>
+                                    </div>
+                                    <blockquote class="texto-avaliacao">
+                                        <p>“O consultório exclusivo para gatos fez toda a diferença. O Tobias tomou as vacinas sem estresse nenhum. Equipe nota 10!”</p>
+                                    </blockquote>
+                                </article>
+                            </li>
+
+                            <li class="item-avaliacao">
+                                <article class="card-avaliacao">
+                                    <header class="topo-avaliacao">
+                                        <span class="avatar-avaliacao" aria-hidden="true">PL</span>
+                                        <div class="autor-avaliacao">
+                                            <h3 class="nome-avaliacao">Patrícia L.</h3>
+                                            <p class="meta-avaliacao">Tutora da Amora · Tatuapé</p>
+                                        </div>
+                                    </header>
+                                    <div class="nota-avaliacao">
+                                        <span class="estrelas" role="img" aria-label="Nota 5 de 5">★★★★★</span>
+                                        <span class="data-avaliacao">há 3 meses</span>
+                                    </div>
+                                    <blockquote class="texto-avaliacao">
+                                        <p>“Gostei muito da atenção e do cuidado durante a consulta. É ótimo encontrar um lugar onde nosso pet é tratado como parte da família.”</p>
+                                    </blockquote>
+                                </article>
+                            </li>
+
+                            <li class="item-avaliacao">
+                                <article class="card-avaliacao">
+                                    <header class="topo-avaliacao">
+                                        <span class="avatar-avaliacao" aria-hidden="true">TN</span>
+                                        <div class="autor-avaliacao">
+                                            <h3 class="nome-avaliacao">Thiago N.</h3>
+                                            <p class="meta-avaliacao">Tutor da Kiara · Santo Amaro</p>
+                                        </div>
+                                    </header>
+                                    <div class="nota-avaliacao">
+                                        <span class="estrelas" role="img" aria-label="Nota 4 de 5">★★★★<span class="estrela-vazia">★</span></span>
+                                        <span class="data-avaliacao">há 3 meses</span>
+                                    </div>
+                                    <blockquote class="texto-avaliacao">
+                                        <p>“A Kiara ficou internada por 4 dias e recebemos boletins todos os dias, com fotos. O estacionamento é pequeno, mas o cuidado compensa.”</p>
+                                    </blockquote>
+                                </article>
+                            </li>
+
+                            <li class="item-avaliacao">
+                                <article class="card-avaliacao">
+                                    <header class="topo-avaliacao">
+                                        <span class="avatar-avaliacao" aria-hidden="true">BF</span>
+                                        <div class="autor-avaliacao">
+                                            <h3 class="nome-avaliacao">Bruno F.</h3>
+                                            <p class="meta-avaliacao">Tutor do Fred · Moema</p>
+                                        </div>
+                                    </header>
+                                    <div class="nota-avaliacao">
+                                        <span class="estrelas" role="img" aria-label="Nota 5 de 5">★★★★★</span>
+                                        <span class="data-avaliacao">há 4 meses</span>
+                                    </div>
+                                    <blockquote class="texto-avaliacao">
+                                        <p>“Agendamento tranquilo, atendimento acolhedor e explicações claras. Com certeza voltarei com meu companheiro de quatro patas!”</p>
+                                    </blockquote>
+                                </article>
+                            </li>
+
+                            <li class="item-avaliacao">
+                                <article class="card-avaliacao">
+                                    <header class="topo-avaliacao">
+                                        <span class="avatar-avaliacao" aria-hidden="true">IT</span>
+                                        <div class="autor-avaliacao">
+                                            <h3 class="nome-avaliacao">Isabela T.</h3>
+                                            <p class="meta-avaliacao">Tutora da Nina · Tatuapé</p>
+                                        </div>
+                                    </header>
+                                    <div class="nota-avaliacao">
+                                        <span class="estrelas" role="img" aria-label="Nota 5 de 5">★★★★★</span>
+                                        <span class="data-avaliacao">há 5 meses</span>
+                                    </div>
+                                    <blockquote class="texto-avaliacao">
+                                        <p>“Minha experiência foi excelente! Toda a equipe foi gentil e demonstrou muito carinho pela minha gatinha. Recomendo muito!”</p>
+                                    </blockquote>
+                                </article>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <div class="controles-avaliacoes">
+                        <button class="seta seta-avaliacao seta-avaliacao-anterior" type="button" aria-label="Avaliações anteriores" aria-controls="trilho-avaliacoes">
+                            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                        </button>
+                        <button class="seta seta-avaliacao seta-avaliacao-proximo" type="button" aria-label="Próximas avaliações" aria-controls="trilho-avaliacoes">
+                            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="unidades" id="unidades" aria-labelledby="titulo-unidades">
+            <div class="cabecalho-unidades">
+                <span class="subtitulo-section">Perto de você</span>
+                <h2 class="titulo1" id="titulo-unidades">Encontre a unidade mais próxima</h2>
+                <p class="texto-unidades">
+                    São três hospitais em São Paulo, com estrutura completa e equipe pronta
+                    para receber você e seu pet, inclusive nas emergências.
+                </p>
+            </div>
+
+            <ul class="lista-unidades">
+                <li>
+                    <article class="card-unidade" id="unidade-tatuape" aria-labelledby="nome-tatuape">
+                        <div class="foto-unidade">
+                            <img src="imagens/unidade1.jpg" alt="Fachada da unidade Tatuapé" width="640" height="400" loading="lazy">
+                            <span class="selo-24h"><i class="fa-solid fa-truck-medical" aria-hidden="true"></i> Emergência 24h</span>
+                        </div>
+
+                        <div class="info-unidade">
+                            <h3 class="nome-unidade" id="nome-tatuape">Tatuapé</h3>
+
+                            <address class="contatos-unidade">
+                                <p class="linha-contato">
+                                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                                    <span>R. Apucarana, 950 – Tatuapé<br>São Paulo – SP, 03311-001</span>
+                                </p>
+                                <p class="linha-contato">
+                                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                                    <span class="telefones-unidade">
+                                        <a href="tel:+551191654000">(11) 9165-4000</a>
+                                        <a href="tel:+551165412500">(11) 6541-2500</a>
+                                    </span>
+                                </p>
+                            </address>
+
+                            <div class="acoes-unidade">
+                                <a class="botao-rota" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.+Apucarana,+950+-+Tatuap%C3%A9,+S%C3%A3o+Paulo+-+SP,+03311-001" target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-solid fa-route" aria-hidden="true"></i> Ver rota
+                                </a>
+                                <a class="link-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=R.+Apucarana,+950+-+Tatuap%C3%A9,+S%C3%A3o+Paulo+-+SP,+03311-001" target="_blank" rel="noopener noreferrer">
+                                    Abrir no Google Maps <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="card-unidade" id="unidade-moema" aria-labelledby="nome-moema">
+                        <div class="foto-unidade">
+                            <img src="imagens/unidade2.jpg" alt="Fachada da unidade Moema" width="640" height="400" loading="lazy">
+                            <span class="selo-24h"><i class="fa-solid fa-truck-medical" aria-hidden="true"></i> Emergência 24h</span>
+                        </div>
+
+                        <div class="info-unidade">
+                            <h3 class="nome-unidade" id="nome-moema">Moema</h3>
+
+                            <address class="contatos-unidade">
+                                <p class="linha-contato">
+                                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                                    <span>Av. Macuco, 521 – Moema<br>São Paulo – SP, 04523-001</span>
+                                </p>
+                                <p class="linha-contato">
+                                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                                    <span class="telefones-unidade">
+                                        <a href="tel:+551150512244">(11) 5051-2244</a>
+                                        <a href="tel:+551120333906">(11) 2033-3906</a>
+                                    </span>
+                                </p>
+                            </address>
+
+                            <div class="acoes-unidade">
+                                <a class="botao-rota" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.+Macuco,+521+-+Moema,+S%C3%A3o+Paulo+-+SP,+04523-001" target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-solid fa-route" aria-hidden="true"></i> Ver rota
+                                </a>
+                                <a class="link-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Macuco,+521+-+Moema,+S%C3%A3o+Paulo+-+SP,+04523-001" target="_blank" rel="noopener noreferrer">
+                                    Abrir no Google Maps <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="card-unidade" id="unidade-santo-amaro" aria-labelledby="nome-santo-amaro">
+                        <div class="foto-unidade">
+                            <img src="imagens/unidade3.jpg" alt="Fachada da unidade Santo Amaro" width="640" height="400" loading="lazy">
+                            <span class="selo-24h"><i class="fa-solid fa-truck-medical" aria-hidden="true"></i> Emergência 24h</span>
+                        </div>
+
+                        <div class="info-unidade">
+                            <h3 class="nome-unidade" id="nome-santo-amaro">Santo Amaro</h3>
+
+                            <address class="contatos-unidade">
+                                <p class="linha-contato">
+                                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                                    <span>R. Verbo Divino, 1100 – Chácara Sto. Antônio<br>São Paulo – SP, 04719-002</span>
+                                </p>
+                                <p class="linha-contato">
+                                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                                    <span class="telefones-unidade">
+                                        <a href="tel:+551122958877">(11) 2295-8877</a>
+                                        <a href="tel:+551151814321">(11) 5181-4321</a>
+                                    </span>
+                                </p>
+                            </address>
+
+                            <div class="acoes-unidade">
+                                <a class="botao-rota" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.+Verbo+Divino,+1100+-+Ch%C3%A1cara+Santo+Ant%C3%B4nio,+S%C3%A3o+Paulo+-+SP,+04719-002" target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-solid fa-route" aria-hidden="true"></i> Ver rota
+                                </a>
+                                <a class="link-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=R.+Verbo+Divino,+1100+-+Ch%C3%A1cara+Santo+Ant%C3%B4nio,+S%C3%A3o+Paulo+-+SP,+04719-002" target="_blank" rel="noopener noreferrer">
+                                    Abrir no Google Maps <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+            </ul>
+
+            <aside class="horario-unidades" aria-labelledby="titulo-horario">
+                <span class="icone-horario" aria-hidden="true"><i class="fa-regular fa-clock"></i></span>
+
+                <div class="horario-texto">
+                    <h3 class="titulo-horario" id="titulo-horario">Horário de funcionamento</h3>
+                    <ul class="lista-horarios">
+                        <li><strong>Consultas:</strong> segunda a sábado, das 8h às 20h</li>
+                        <li><strong>Emergência:</strong> 24 horas, todos os dias</li>
+                    </ul>
+                </div>
+
+                <p class="status-atendimento" aria-live="polite">
+                    <span class="ponto-status" aria-hidden="true"></span>
+                    <span class="texto-status">Emergência 24h aberta agora</span>
+                </p>
+            </aside>
+        </section>
+
+        <section class="duvidas" id="duvidas" aria-labelledby="titulo-duvidas">
+            <div class="duvidas-container">
+
+                <div class="duvidas-lateral">
+                    <div class="cabecalho-duvidas">
+                        <span class="subtitulo-section">Podemos ajudar?</span>
+                        <h2 class="titulo1" id="titulo-duvidas">Dúvidas frequentes</h2>
+                        <p class="texto-duvidas">Respostas para planejar a visita e cuidar do seu pet com tranquilidade.</p>
+                    </div>
+
+                    <div class="ajuda-duvidas">
+                        <span class="icone-ajuda" aria-hidden="true"><i class="fa-regular fa-comments"></i></span>
+                        <div>
+                            <p class="titulo-ajuda">Não encontrou o que procurava?</p>
+                            <p class="texto-ajuda">Nossa equipe responde rapidinho pelo WhatsApp ou telefone.</p>
+                        </div>
+                        <a class="link-ajuda" href="#fale-conosco">
+                            Fale com a gente <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lista-duvidas">
+
+                    <div class="item-duvida">
+                        <h3 class="pergunta-duvida">
+                            <button class="botao-duvida" id="pergunta-1" type="button" aria-expanded="false" aria-controls="resposta-1">
+                                <span>A Quatro Patas funciona 24 horas?</span>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                        </h3>
+                        <div class="resposta-duvida" id="resposta-1" role="region" aria-labelledby="pergunta-1">
+                            <div class="conteudo-resposta">
+                                <p>
+                                    Sim! A emergência funciona 24 horas, todos os dias, inclusive à noite,
+                                    nos fins de semana e feriados. As consultas agendadas acontecem de
+                                    segunda a sábado, das 8h às 20h.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-duvida">
+                        <h3 class="pergunta-duvida">
+                            <button class="botao-duvida" id="pergunta-2" type="button" aria-expanded="false" aria-controls="resposta-2">
+                                <span>A clínica aceita convênios veterinários?</span>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                        </h3>
+                        <div class="resposta-duvida" id="resposta-2" role="region" aria-labelledby="pergunta-2">
+                            <div class="conteudo-resposta">
+                                <p>
+                                    Sim, aceitamos alguns convênios veterinários. Como a cobertura varia
+                                    conforme o plano e o procedimento, fale com a nossa equipe para confirmar
+                                    se o seu convênio é aceito e quais atendimentos estão incluídos.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-duvida">
+                        <h3 class="pergunta-duvida">
+                            <button class="botao-duvida" id="pergunta-3" type="button" aria-expanded="false" aria-controls="resposta-3">
+                                <span>Preciso agendar uma consulta para levar meu pet?</span>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                        </h3>
+                        <div class="resposta-duvida" id="resposta-3" role="region" aria-labelledby="pergunta-3">
+                            <div class="conteudo-resposta">
+                                <p>
+                                    Para consultas de rotina, recomendamos agendar com antecedência.
+                                    Em emergências, venha a qualquer hora: o atendimento é 24h. Se puder,
+                                    ligue no caminho para que a equipe já se prepare para receber seu pet.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-duvida">
+                        <h3 class="pergunta-duvida">
+                            <button class="botao-duvida" id="pergunta-4" type="button" aria-expanded="false" aria-controls="resposta-4">
+                                <span>Quais animais são atendidos?</span>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                        </h3>
+                        <div class="resposta-duvida" id="resposta-4" role="region" aria-labelledby="pergunta-4">
+                            <div class="conteudo-resposta">
+                                <p>
+                                    Atendemos cães e gatos, com atenção individualizada para cada paciente.
+                                    Para outras espécies, entre em contato e confirme a disponibilidade
+                                    de atendimento.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-duvida">
+                        <h3 class="pergunta-duvida">
+                            <button class="botao-duvida" id="pergunta-5" type="button" aria-expanded="false" aria-controls="resposta-5">
+                                <span>O que fazer se meu pet tiver uma emergência?</span>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                        </h3>
+                        <div class="resposta-duvida" id="resposta-5" role="region" aria-labelledby="pergunta-5">
+                            <div class="conteudo-resposta">
+                                <p>
+                                    Se o seu pet tiver dificuldade para respirar, convulsões, sangramento
+                                    intenso, desmaio ou suspeita de intoxicação, procure atendimento
+                                    imediatamente. Venha direto para a unidade mais próxima e, se possível,
+                                    ligue durante o trajeto para receber orientações.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-duvida">
+                        <h3 class="pergunta-duvida">
+                            <button class="botao-duvida" id="pergunta-6" type="button" aria-expanded="false" aria-controls="resposta-6">
+                                <span>Quais serviços a Quatro Patas oferece?</span>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                        </h3>
+                        <div class="resposta-duvida" id="resposta-6" role="region" aria-labelledby="pergunta-6">
+                            <div class="conteudo-resposta">
+                                <p>
+                                    Oferecemos consultas clínicas e especializadas, vacinação, exames
+                                    laboratoriais e de imagem, cirurgias, internação, UTI, emergência 24h
+                                    e banho &amp; tosa. A disponibilidade pode variar por unidade.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-duvida">
+                        <h3 class="pergunta-duvida">
+                            <button class="botao-duvida" id="pergunta-7" type="button" aria-expanded="false" aria-controls="resposta-7">
+                                <span>Como entro em contato com a Quatro Patas?</span>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                        </h3>
+                        <div class="resposta-duvida" id="resposta-7" role="region" aria-labelledby="pergunta-7">
+                            <div class="conteudo-resposta">
+                                <p>
+                                    Pelo WhatsApp, telefone, e-mail ou pelo formulário logo abaixo.
+                                    Tiramos dúvidas sobre consultas, convênios, serviços e emergências.
+                                    <a href="#fale-conosco">Ver canais de contato</a>.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="fale-conosco" id="fale-conosco" aria-labelledby="titulo-contato">
+            <div class="contato-container">
+
+                <div class="contato-info">
+                    <div class="cabecalho-contato">
+                        <span class="subtitulo-section">Vamos conversar</span>
+                        <h2 class="titulo1" id="titulo-contato">Fale com a Quatro Patas</h2>
+                        <p class="texto-contato">Nossa equipe está pronta para orientar você e ajudar a agendar o cuidado do seu pet.</p>
+                    </div>
+
+                    <ul class="canais-contato">
+                        <li>
+                            <a class="canal-contato canal-whatsapp" href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer">
+                                <span class="icone-canal" aria-hidden="true"><i class="fa-brands fa-whatsapp"></i></span>
+                                <span class="info-canal">
+                                    <span class="rotulo-canal">WhatsApp</span>
+                                    <span class="valor-canal">(11) 99999-9999</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-right seta-canal" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="canal-contato" href="tel:+551199999999">
+                                <span class="icone-canal" aria-hidden="true"><i class="fa-solid fa-phone"></i></span>
+                                <span class="info-canal">
+                                    <span class="rotulo-canal">Telefone</span>
+                                    <span class="valor-canal">(11) 9999-9999</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-right seta-canal" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="canal-contato" href="mailto:contato@quatropatas.com">
+                                <span class="icone-canal" aria-hidden="true"><i class="fa-regular fa-envelope"></i></span>
+                                <span class="info-canal">
+                                    <span class="rotulo-canal">E-mail</span>
+                                    <span class="valor-canal">contato@quatropatas.com</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-right seta-canal" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                    </ul>
+
+                    <div class="horario-contato">
+                        <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                        <p>
+                            <strong>Consultas:</strong> seg. a sáb., das 8h às 20h<br>
+                            <strong>Emergências:</strong> 24 horas, todos os dias
+                        </p>
+                    </div>
+
+                    <p class="aviso-emergencia" role="note">
+                        <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
+                        <span>
+                            <strong>Em uma urgência, não use o formulário.</strong>
+                            Ligue para a unidade ou vá direto ao hospital mais próximo.
+                        </span>
+                    </p>
+                </div>
+
+                <div class="contato-formulario">
+                    <h3 class="titulo-formulario">Envie sua mensagem</h3>
+                    <p class="texto-formulario">Preencha os campos e continue a conversa pelo WhatsApp.</p>
+
+                    <form class="formulario" id="formulario-contato" novalidate>
+                        <div class="campo">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" autocomplete="name" minlength="2" maxlength="80" required aria-describedby="erro-nome">
+                            <p class="erro-campo" id="erro-nome" aria-live="polite"></p>
+                        </div>
+
+                        <div class="campo">
+                            <label for="telefone">Telefone/WhatsApp</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" autocomplete="tel-national" inputmode="numeric" maxlength="15" required aria-describedby="erro-telefone">
+                            <p class="erro-campo" id="erro-telefone" aria-live="polite"></p>
+                        </div>
+
+                        <div class="campo campo-inteiro">
+                            <label for="unidade">Unidade de preferência</label>
+                            <div class="select-wrapper">
+                                <select id="unidade" name="unidade">
+                                    <option value="">Qualquer unidade</option>
+                                    <option value="Tatuapé">Tatuapé</option>
+                                    <option value="Moema">Moema</option>
+                                    <option value="Santo Amaro">Santo Amaro</option>
+                                </select>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </div>
+                        </div>
+
+                        <div class="campo campo-inteiro">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="5" minlength="10" maxlength="600" placeholder="Como podemos ajudar você e seu pet?" required aria-describedby="erro-mensagem contador-mensagem"></textarea>
+                            <div class="rodape-campo">
+                                <p class="erro-campo" id="erro-mensagem" aria-live="polite"></p>
+                                <span class="contador-caracteres" id="contador-mensagem">0/600</span>
+                            </div>
+                        </div>
+
+                        <button class="botao-enviar campo-inteiro" type="submit">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                            Enviar pelo WhatsApp
+                        </button>
+
+                        <p class="status-formulario campo-inteiro" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="blog" id="blog" aria-labelledby="titulo-blog">
+            <div class="cabecalho-blog">
+                <div class="cabecalho-blog-texto">
+                    <span class="subtitulo-section">Blog Quatro Patas</span>
+                    <h2 class="titulo1" id="titulo-blog">Informação e cuidado para uma vida mais saudável</h2>
+                    <p class="texto-blog">
+                        Dicas da nossa equipe veterinária para você cuidar do seu companheiro
+                        com segurança e carinho, em todas as fases da vida.
+                    </p>
+                </div>
+
+                <a class="botao-ver-artigos botao-ver-artigos-topo" href="#">
+                    Ver todos os artigos <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </div>
+
+            <ul class="lista-blog">
+                <li class="item-blog item-blog-destaque">
+                    <article class="card-blog">
+                        <div class="foto-blog">
+                            <img src="https://purina.com.br/sites/default/files/noticias/2020/06/cachorro-nao-quer-beber-agua-veja-6-formas-de-incentivar-a-hidratacao.jpg" alt="Cachorro bebendo água fresca em um dia de sol" width="800" height="500" loading="lazy">
+                            <span class="placeholder-blog" aria-hidden="true"><i class="fa-solid fa-sun"></i></span>
+                           
+                        </div>
+
+                        <div class="conteudo-blog">
+                            <div class="meta-blog">
+                                <span class="categoria-blog">Cuidados no dia a dia</span>
+                                <span class="leitura-blog"><i class="fa-regular fa-clock" aria-hidden="true"></i> 5 min de leitura</span>
+                            </div>
+                            <h3 class="titulo-card-blog">
+                                <a class="link-card-blog" href="#">Cuidados com os pets no verão</a>
+                            </h3>
+                            <p class="resumo-blog">
+                                Água fresca sempre à mão, sombra e passeios antes das 10h ou depois das 17h
+                                ajudam a evitar insolação, desidratação e queimaduras nas patinhas.
+                            </p>
+                            <span class="ler-mais-blog" aria-hidden="true">Ler artigo <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="item-blog">
+                    <article class="card-blog">
+                        <div class="foto-blog">
+                            <img src="https://purina.com.br/sites/default/files/noticias/2021/08/vacina-para-cachorro-quando-o-filhote-pode-tomar-quais-as-primeiras-doses-tudo-sobre-a-prevencao.jpg" alt="Veterinária aplicando vacina em um filhote" width="800" height="500" loading="lazy">
+                            <span class="placeholder-blog" aria-hidden="true"><i class="fa-solid fa-syringe"></i></span>
+                        </div>
+
+                        <div class="conteudo-blog">
+                            <div class="meta-blog">
+                                <span class="categoria-blog">Prevenção</span>
+                                <span class="leitura-blog"><i class="fa-regular fa-clock" aria-hidden="true"></i> 4 min de leitura</span>
+                            </div>
+                            <h3 class="titulo-card-blog">
+                                <a class="link-card-blog" href="#">Vacinação: quais são as vacinas essenciais?</a>
+                            </h3>
+                            <p class="resumo-blog">
+                                Conheça as principais vacinas para cães e gatos e entenda por que o calendário
+                                deve respeitar a idade e a rotina do seu pet.
+                            </p>
+                            <span class="ler-mais-blog" aria-hidden="true">Ler artigo <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="item-blog">
+                    <article class="card-blog">
+                        <div class="foto-blog">
+                            <img src="https://www.goldlabvet.com/wp-content/uploads/2025/05/gato-tossindo-seco-com-sua-dona-triste.jpg" alt="Gato deitado e quieto no sofá" width="800" height="500" loading="lazy">
+                            <span class="placeholder-blog" aria-hidden="true"><i class="fa-solid fa-paw"></i></span>
+                        </div>
+
+                        <div class="conteudo-blog">
+                            <div class="meta-blog">
+                                <span class="categoria-blog">Saúde e comportamento</span>
+                                <span class="leitura-blog"><i class="fa-regular fa-clock" aria-hidden="true"></i> 6 min de leitura</span>
+                            </div>
+                            <h3 class="titulo-card-blog">
+                                <a class="link-card-blog" href="#">Como identificar sinais de dor no seu pet</a>
+                            </h3>
+                            <p class="resumo-blog">
+                                Esconder-se, comer menos ou evitar o colo podem ser sinais de dor.
+                                Saiba o que observar e quando procurar o veterinário.
+                            </p>
+                            <span class="ler-mais-blog" aria-hidden="true">Ler artigo <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="item-blog">
+                    <article class="card-blog">
+                        <div class="foto-blog">
+                            <img src="https://receitanatureba.com/wp-content/uploads/2019/09/Comida-Caseira-para-Cachorro-1-1024x1024.jpg" alt="Cachorro olhando para um prato de comida" width="800" height="500" loading="lazy">
+                            <span class="placeholder-blog" aria-hidden="true"><i class="fa-solid fa-bowl-food"></i></span>
+                        </div>
+
+                        <div class="conteudo-blog">
+                            <div class="meta-blog">
+                                <span class="categoria-blog">Nutrição</span>
+                                <span class="leitura-blog"><i class="fa-regular fa-clock" aria-hidden="true"></i> 5 min de leitura</span>
+                            </div>
+                            <h3 class="titulo-card-blog">
+                                <a class="link-card-blog" href="#">Alimentos perigosos para cães e gatos</a>
+                            </h3>
+                            <p class="resumo-blog">
+                                Chocolate, uva, cebola e xilitol podem causar intoxicação. Veja a lista
+                                completa e o que fazer se o seu pet comer algum deles.
+                            </p>
+                            <span class="ler-mais-blog" aria-hidden="true">Ler artigo <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </article>
+                </li>
+            </ul>
+
+            <div class="rodape-blog">
+                <a class="botao-ver-artigos" href="#">
+                    Ver todos os artigos <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </div>
+        </section>
+
     </main>
+
+    <footer class="rodape">
+        <div class="rodape-container">
+
+            <div class="rodape-marca">
+                <a class="rodape-logo" href="#inicio" aria-label="Quatro Patas - voltar ao início">
+                    <img src="imagens/logo-foot.png" alt="">
+                </a>
+
+                <p class="rodape-descricao">
+                    Hospital veterinário com atendimento humanizado e emergência 24h
+                    em três unidades de São Paulo.
+                </p>
+
+                <p class="rodape-social-titulo">Siga-nos</p>
+                <ul class="rodape-social">
+                    <li>
+                        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="rodape-coluna">
+                <h2 class="rodape-titulo">Unidades</h2>
+
+                <ul class="rodape-unidades">
+                    <li>
+                        <h3>Tatuapé</h3>
+                        <address>
+                            <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> R. Apucarana, 950 – Tatuapé, São Paulo – SP</p>
+                            <p>
+                                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                                <span>
+                                    <a href="tel:+551191654000">(11) 9165-4000</a> ·
+                                    <a href="tel:+551165412500">(11) 6541-2500</a>
+                                </span>
+                            </p>
+                        </address>
+                    </li>
+                    <li>
+                        <h3>Moema</h3>
+                        <address>
+                            <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Av. Macuco, 521 – Moema, São Paulo – SP</p>
+                            <p>
+                                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                                <span>
+                                    <a href="tel:+551150512244">(11) 5051-2244</a> ·
+                                    <a href="tel:+551120333906">(11) 2033-3906</a>
+                                </span>
+                            </p>
+                        </address>
+                    </li>
+                    <li>
+                        <h3>Santo Amaro</h3>
+                        <address>
+                            <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> R. Verbo Divino, 1100 – Chácara Sto. Antônio, São Paulo – SP</p>
+                            <p>
+                                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                                <span>
+                                    <a href="tel:+551122958877">(11) 2295-8877</a> ·
+                                    <a href="tel:+551151814321">(11) 5181-4321</a>
+                                </span>
+                            </p>
+                        </address>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="rodape-coluna">
+                <h2 class="rodape-titulo">Atendimento</h2>
+
+                <dl class="rodape-horarios">
+                    <div>
+                        <dt>Tatuapé</dt>
+                        <dd>Clínica: 8h às 20h (emergências 24h)</dd>
+                        <dd>Pet shop e banho e tosa: 9h às 19h</dd>
+                    </div>
+                    <div>
+                        <dt>Moema</dt>
+                        <dd>Clínica: 8h às 20h (emergências 24h)</dd>
+                        <dd>Pet shop e banho e tosa: 9h às 18h</dd>
+                    </div>
+                    <div>
+                        <dt>Santo Amaro</dt>
+                        <dd>Clínica: 8h às 20h (emergências 24h)</dd>
+                        <dd>Pet shop e banho e tosa: 10h às 18h</dd>
+                    </div>
+                </dl>
+            </div>
+
+            <nav class="rodape-coluna" aria-label="Serviços">
+                <h2 class="rodape-titulo">Serviços</h2>
+
+                <ul class="rodape-links">
+                    <li><a href="#">Vacina para cães</a></li>
+                    <li><a href="#">Vacina para gatos</a></li>
+                    <li><a href="#">Atendimento veterinário</a></li>
+                    <li><a href="#">UTI</a></li>
+                    <li><a href="#">Internação</a></li>
+                    <li><a href="#">Castração</a></li>
+                    <li><a href="#">Banho e tosa</a></li>
+                    <li><a href="#">Plano preventivo</a></li>
+                    <li><a href="#servicos">Todos os serviços</a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+        <div class="rodape-base">
+            <p>© 2026 Quatro Patas. Todos os direitos reservados.</p>
+            <p>Desenvolvido por Isabelly Santos</p>
+            <a class="voltar-topo" href="#inicio">
+                Voltar ao topo <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+            </a>
+        </div>
+    </footer>
 
 </body>
 </html>

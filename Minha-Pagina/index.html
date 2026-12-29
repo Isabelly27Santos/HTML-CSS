@@ -1,428 +1,1049 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>HTML & CSS | Isabelly Santos</title>
+    <meta
+        name="description"
+        content="Portfólio de Isabelly Santos, estudante de Engenharia de Software. Conheça meus projetos, estudos e minha trajetória em desenvolvimento."
+    >
 
+    <meta name="theme-color" content="#15151b">
+
+    <title>Isabelly Santos | Portfólio</title>
+
+    <!-- Estilos do portfólio -->
     <link rel="stylesheet" href="style.css">
 
-    <!-- Ícones do Font Awesome-->
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Ícones -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
 </head>
 
 <body>
 
-    <!-- Cabeçalho -->
-    <header>
-        <nav class="navbar">
-            <h1 class="logo">&lt;Hello World! I'm Isabelly /&gt;</h1>
+    <a class="skip-link" href="#conteudo">
+        Pular para o conteúdo principal
+    </a>
 
-            <div class="links">
-                <a href="#inicio">Início</a>
-                <a href="#sobre">Sobre</a>
-                <a href="#tecnologias">Tecnologias</a>
-                <a href="#projetos">Projetos</a>
-                
-            </div>
-        </nav>
+    <!-- =========================
+         CABEÇALHO
+    ========================== -->
+    <header class="site-header">
+
+        <div class="container header-content">
+
+            <a
+                class="brand"
+                href="#inicio"
+                aria-label="Isabelly Santos — início"
+            >
+                <span class="brand-symbol" aria-hidden="true">
+                    is<span>.</span>
+                </span>
+
+                <span class="brand-name">
+                    Isabelly Santos
+                </span>
+            </a>
+
+            <nav class="main-nav" aria-label="Navegação principal">
+                <ul class="nav-list">
+                    <li>
+                        <a href="#inicio">Início</a>
+                    </li>
+
+                    <li>
+                        <a href="#projetos">Projetos</a>
+                    </li>
+
+                    <li>
+                        <a href="#sobre">Sobre</a>
+                    </li>
+
+                    <li>
+                        <a class="nav-contact" href="#contato">
+                            Contato
+                            <i
+                                class="fa-solid fa-arrow-up-right-from-square"
+                                aria-hidden="true"
+                            ></i>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+
     </header>
 
+    <main id="conteudo" tabindex="-1">
 
-    <main>
+        <!-- =========================
+             APRESENTAÇÃO
+        ========================== -->
+        <section
+            class="hero section"
+            id="inicio"
+            aria-labelledby="hero-title"
+        >
 
-        <section id="inicio" class="hero">
+            <div class="container hero-layout">
 
-            <div class="hero-text">
-                <p class="tag">&lt; HTML5 + CSS3 /&gt;</p>
+                <div class="hero-content">
 
-                <h2>
-                    Meus estudos de
-                    <span>HTML5 e CSS3</span>
-                </h2>
+                    <p class="eyebrow">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        Portfólio pessoal
+                    </p>
 
-                <p>
-                    Um espaço para reunir meus estudos, exercícios e projetos
-                    desenvolvidos durante minha jornada de aprendizado em
-                    desenvolvimento web.
-                </p>
+                    <h1 id="hero-title">
+                        Olá, meu nome é
+                        <span class="hero-name">
+                            Isabelly Santos<span class="accent">!</span>
+                        </span>
+                    </h1>
 
-                <div class="buttons">
-                    <a href="#projetos" class="button">
-                        Ver projetos
-                    </a>
+                    <p class="hero-subtitle">
+                        Estudante de Engenharia de Software.
+                        <span>Ideias, código e aprendizado contínuo.</span>
+                    </p>
 
-                    <a href="https://github.com/isabelly27santos"
-                       target="_blank"
-                       class="button secondary">
-                        <i class="fa-brands fa-github"></i>
-                        GitHub
-                    </a>
+                    <p class="hero-description">
+                        Estou construindo minha trajetória em desenvolvimento,
+                        transformando o que aprendo em projetos.
+                        Aqui você encontra uma seleção dos meus trabalhos
+                        e acompanha minha evolução.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a
+                            class="button button-primary"
+                            href="#projetos"
+                        >
+                            Explorar projetos
+                            <i
+                                class="fa-solid fa-arrow-down"
+                                aria-hidden="true"
+                            ></i>
+                        </a>
+
+                        <a
+                            class="button button-secondary"
+                            href="https://github.com/isabelly27santos"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <i
+                                class="fa-brands fa-github"
+                                aria-hidden="true"
+                            ></i>
+
+                            Meu GitHub
+
+                            <span class="sr-only">
+                                (abre em nova aba)
+                            </span>
+                        </a>
+
+                    </div>
+
+                    <ul class="hero-highlights" aria-label="Meu momento">
+                        <li>Engenharia de Software</li>
+                        <li>Projetos na prática</li>
+                        <li>Em constante evolução</li>
+                    </ul>
+
                 </div>
+
+                <!-- Composição visual decorativa, estilizada no CSS -->
+                <div class="hero-visual" aria-hidden="true">
+
+                    <div class="hero-glow"></div>
+
+                    <div class="visual-orbit visual-orbit-one"></div>
+                    <div class="visual-orbit visual-orbit-two"></div>
+
+                    <div class="developer-card">
+
+                        <div class="developer-card-top">
+                            <div class="window-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <span>portfolio.dev</span>
+                        </div>
+
+                        <div class="developer-card-body">
+
+                            <div class="developer-monogram">
+                                IS<span>.</span>
+                            </div>
+
+                            <span class="developer-label">
+                                Isabelly Santos
+                            </span>
+
+                            <span class="developer-caption">
+                                Construindo minha trajetória
+                            </span>
+
+                            <div class="developer-divider"></div>
+
+                            <div class="developer-card-footer">
+                                <span>&lt;ideias&gt;</span>
+                                <span>&lt;projetos /&gt;</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="floating-label floating-label-top">
+                        <i class="fa-solid fa-code"></i>
+                        Aprender criando
+                    </div>
+
+                    <div class="floating-label floating-label-bottom">
+                        <i class="fa-solid fa-sparkles"></i>
+                        Um projeto de cada vez
+                    </div>
+
+                </div>
+
             </div>
 
-            <div class="code-card">
+            <a class="scroll-indicator" href="#projetos">
+                Conheça meu trabalho
+                <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+            </a>
 
-                <div class="code-top">
-                    <span></span>
-                    <span></span>
-                    <span></span>
+        </section>
+
+        <!-- =========================
+             PROJETOS
+        ========================== -->
+        <section
+            class="projects-section section"
+            id="projetos"
+            aria-labelledby="projects-title"
+        >
+
+            <div class="container">
+
+                <header class="section-header">
+
+                    <div>
+                        <p class="eyebrow">01 — Projetos</p>
+
+                        <h2 id="projects-title">
+                            Aprendizado que ganha
+                            <span class="accent">forma.</span>
+                        </h2>
+                    </div>
+
+                    <p class="section-description">
+                        Uma seleção de projetos que representam minha
+                        jornada, explorando diferentes ideias, interfaces
+                        e possibilidades de desenvolvimento.
+                    </p>
+
+                </header>
+
+                <div class="projects-grid">
+
+                    <!-- PROJETO: QUATRO PATAS -->
+                    <article
+                        class="project-card project-card-featured"
+                        aria-labelledby="quatro-patas-title"
+                    >
+
+                        <div
+                            class="project-preview preview-pets"
+                            aria-hidden="true"
+                        >
+                            <span class="preview-decoration"></span>
+
+                            <div class="preview-content">
+                                <i class="fa-solid fa-paw"></i>
+                                <span>Quatro Patas</span>
+                            </div>
+
+                            <span class="preview-label">Site</span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-heading">
+                                <span class="project-category">
+                                    Projeto em destaque
+                                </span>
+
+                                <span class="project-number">01</span>
+                            </div>
+
+                            <h3 id="quatro-patas-title">
+                                Clínica Quatro Patas
+                            </h3>
+
+                            <p>
+                                Site desenvolvido do zero para um hospital veterinário.
+                             Uso de HTML5, CSS3 e JavaScript, com foco em estruturação semântica, estilização, responsividade, manipulação do DOM e interatividade.
+Também utilizei bibliotecas externas como Font Awesome para ícones, Google Fonts para tipografia e Lottie para animações.
+                            </p>
+
+                           <ul
+                                class="project-tags"
+                                aria-label="Tecnologias do BookTime"
+                            >
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+
+                            <div class="project-footer">
+
+                                    <a
+                                        class="project-link"
+                                        href="https://isabelly27santos.github.io/HTML-CSS/clinica-veterinaria/index.html"
+                                        rel="noopener noreferrer"
+                                    >
+                                        Explorar projeto
+                                        <i
+                                            class="fa-solid fa-arrow-up-right-from-square"
+                                            aria-hidden="true"
+                                        ></i>
+                                        <span class="sr-only">
+                                            Quatro Patas (abre em nova aba)
+                                        </span>
+                                    </a>
+        
+
+                                <span class="project-status">
+                                    
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- PROJETO: BOOKTIME -->
+                    <article
+                        class="project-card"
+                        aria-labelledby="booktime-title"
+                    >
+
+                        <div
+                            class="project-preview preview-booktime"
+                            aria-hidden="true"
+                        >
+                            <span class="preview-decoration"></span>
+
+                            <div class="preview-content">
+                                <i class="fa-solid fa-book-open"></i>
+                                <span>BookTime</span>
+                            </div>
+
+                            <span class="preview-label">Interface</span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-heading">
+                                <span class="project-category">
+                                    Login e cadastro
+                                </span>
+
+                                <span class="project-number">02</span>
+                            </div>
+
+                            <h3 id="booktime-title">
+                                BookTime
+                            </h3>
+
+                            <p>
+                                Interface de login e cadastro desenvolvida
+                                para praticar formulários, composição visual
+                                e animações com JavaScript.
+                            </p>
+
+                            <ul
+                                class="project-tags"
+                                aria-label="Tecnologias do BookTime"
+                            >
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+
+                            <div class="project-footer">
+                                <a
+                                    class="project-link"
+                                    href="https://isabelly27santos.github.io/HTML-CSS/tela-login/index.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Explorar projeto
+
+                                    <i
+                                        class="fa-solid fa-arrow-up-right-from-square"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    <span class="sr-only">
+                                        BookTime (abre em nova aba)
+                                    </span>
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- PROJETO: ANDROID -->
+                    <article
+                        class="project-card"
+                        aria-labelledby="android-title"
+                    >
+
+                        <div
+                            class="project-preview preview-android"
+                            aria-hidden="true"
+                        >
+                            <span class="preview-decoration"></span>
+
+                            <div class="preview-content">
+                                <i class="fa-brands fa-android"></i>
+                                <span>Android</span>
+                            </div>
+
+                            <span class="preview-label">Conteúdo</span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-heading">
+                                <span class="project-category">
+                                    Página informativa
+                                </span>
+
+                                <span class="project-number">03</span>
+                            </div>
+
+                            <h3 id="android-title">
+                                Curiosidades Android
+                            </h3>
+
+                            <p>
+                                Página de conteúdo sobre o Android,
+                                explorando estrutura semântica, imagens,
+                                vídeos e organização visual.
+                            </p>
+
+                            <ul
+                                class="project-tags"
+                                aria-label="Tecnologias de Curiosidades Android"
+                            >
+                                <li>HTML</li>
+                                <li>CSS</li>
+                            </ul>
+
+                            <div class="project-footer">
+                                <a
+                                    class="project-link"
+                                    href="https://isabelly27santos.github.io/HTML-CSS/Modulo-2/desafios/d010/index.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Explorar projeto
+
+                                    <i
+                                        class="fa-solid fa-arrow-up-right-from-square"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    <span class="sr-only">
+                                        Curiosidades Android (abre em nova aba)
+                                    </span>
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- PROJETO: CELULAR INTERATIVO -->
+                    <article
+                        class="project-card"
+                        aria-labelledby="celular-title"
+                    >
+
+                        <div
+                            class="project-preview preview-phone"
+                            aria-hidden="true"
+                        >
+                            <span class="preview-decoration"></span>
+
+                            <div class="preview-content">
+                                <i class="fa-solid fa-mobile-screen-button"></i>
+                                <span>Celular Interativo</span>
+                            </div>
+
+                            <span class="preview-label">Experimentação</span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-heading">
+                                <span class="project-category">
+                                    Navegação e conteúdo
+                                </span>
+
+                                <span class="project-number">04</span>
+                            </div>
+
+                            <h3 id="celular-title">
+                                Celular Interativo
+                            </h3>
+
+                            <p>
+                                Simulação visual de um celular com navegação
+                                por botões e exibição de páginas por meio
+                                de iframes.
+                            </p>
+
+                            <ul
+                                class="project-tags"
+                                aria-label="Tecnologias de Celular Interativo"
+                            >
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>iframes</li>
+                            </ul>
+
+                            <div class="project-footer">
+                                <a
+                                    class="project-link"
+                                    href="https://isabelly27santos.github.io/HTML-CSS/Modulo-4/desafios/d015/index.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Explorar projeto
+
+                                    <i
+                                        class="fa-solid fa-arrow-up-right-from-square"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    <span class="sr-only">
+                                        Celular Interativo (abre em nova aba)
+                                    </span>
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- PROJETO: LOGIN -->
+                    <article
+                        class="project-card"
+                        aria-labelledby="login-title"
+                    >
+
+                        <div
+                            class="project-preview preview-login"
+                            aria-hidden="true"
+                        >
+                            <span class="preview-decoration"></span>
+
+                            <div class="preview-content">
+                                <i class="fa-solid fa-right-to-bracket"></i>
+                                <span>Login</span>
+                            </div>
+
+                            <span class="preview-label">Interface</span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-heading">
+                                <span class="project-category">
+                                    Formulários
+                                </span>
+
+                                <span class="project-number">05</span>
+                            </div>
+
+                            <h3 id="login-title">
+                                Tela de Login
+                            </h3>
+
+                            <p>
+                                Interface de autenticação criada para praticar
+                                a estrutura de formulários e a apresentação
+                                de campos e botões.
+                            </p>
+
+                            <ul
+                                class="project-tags"
+                                aria-label="Tecnologias da Tela de Login"
+                            >
+                                <li>HTML</li>
+                                <li>CSS</li>
+                            </ul>
+
+                            <div class="project-footer">
+                                <a
+                                    class="project-link"
+                                    href="https://isabelly27santos.github.io/HTML-CSS/Modulo-4/desafios/d016/index.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Explorar projeto
+
+                                    <i
+                                        class="fa-solid fa-arrow-up-right-from-square"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    <span class="sr-only">
+                                        Tela de Login (abre em nova aba)
+                                    </span>
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- PROJETO: CORDEL -->
+                    <article
+                        class="project-card"
+                        aria-labelledby="cordel-title"
+                    >
+
+                        <div
+                            class="project-preview preview-cordel"
+                            aria-hidden="true"
+                        >
+                            <span class="preview-decoration"></span>
+
+                            <div class="preview-content">
+                                <i class="fa-solid fa-feather-pointed"></i>
+                                <span>Cordel Moderno</span>
+                            </div>
+
+                            <span class="preview-label">Leitura</span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-heading">
+                                <span class="project-category">
+                                    Tipografia e composição
+                                </span>
+
+                                <span class="project-number">06</span>
+                            </div>
+
+                            <h3 id="cordel-title">
+                                Cordel Moderno
+                            </h3>
+
+                            <p>
+                                Projeto de leitura que combina poesia,
+                                imagens de fundo e tipografia, explorando
+                                diferentes recursos de estilização.
+                            </p>
+
+                            <ul
+                                class="project-tags"
+                                aria-label="Tecnologias de Cordel Moderno"
+                            >
+                                <li>HTML</li>
+                                <li>CSS</li>
+                            </ul>
+
+                            <div class="project-footer">
+                                <a
+                                    class="project-link"
+                                    href="https://isabelly27santos.github.io/HTML-CSS/Modulo-2/desafios/d012/index.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Explorar projeto
+
+                                    <i
+                                        class="fa-solid fa-arrow-up-right-from-square"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    <span class="sr-only">
+                                        Cordel Moderno (abre em nova aba)
+                                    </span>
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </article>
+
                 </div>
 
-                <pre><code>
-<span class="pink">&lt;html</span>
-    <span class="blue">lang</span>=<span class="green">"pt-BR"</span><span class="pink">&gt;</span>
+                <div class="section-bottom">
+                    <p>
+                        Mais estudos e projetos estão no meu GitHub.
+                    </p>
 
-    <span class="pink">&lt;body&gt;</span>
+                    <a
+                        class="text-link"
+                        href="https://github.com/isabelly27santos"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Explorar repositórios
 
-        <span class="pink">&lt;h1&gt;</span>
-            Olá, mundo! 💗
-        <span class="pink">&lt;/h1&gt;</span>
+                        <i
+                            class="fa-solid fa-arrow-right"
+                            aria-hidden="true"
+                        ></i>
 
-        <span class="pink">&lt;p&gt;</span>
-            Desenvolvedora em construção...
-        <span class="pink">&lt;/p&gt;</span>
-
-    <span class="pink">&lt;/body&gt;</span>
-<span class="pink">&lt;/html&gt;</span>
-                </code></pre>
+                        <span class="sr-only">
+                            (abre em nova aba)
+                        </span>
+                    </a>
+                </div>
 
             </div>
 
         </section>
 
+        <!-- =========================
+             SOBRE
+        ========================== -->
+        <section
+            class="about-section section"
+            id="sobre"
+            aria-labelledby="about-title"
+        >
 
-        <!-- Sobre -->
-        <section id="sobre" class="section">
+            <div class="container about-layout">
 
-            <p class="section-tag">01 • SOBRE</p>
+                <div class="about-content">
 
-            <h2>Minha jornada</h2>
+                    <p class="eyebrow">02 — Sobre mim</p>
 
-            <div class="about">
+                    <h2 id="about-title">
+                        Curiosidade para aprender.
+                        <span class="accent">Dedicação para construir.</span>
+                    </h2>
 
-                <div class="about-icon">
-                    <i class="fa-solid fa-code"></i>
+                    <p>
+                        Sou Isabelly Santos, estudante de
+                        <strong>Engenharia de Software</strong>,
+                        e estou construindo minha base em desenvolvimento.
+                    </p>
+
+                    <p>
+                        Gosto de colocar o aprendizado em prática por meio
+                        de projetos. Cada trabalho é uma oportunidade
+                        de explorar novas ideias, enfrentar desafios
+                        e entender melhor como as coisas funcionam.
+                    </p>
+
+                    <p>
+                        Parte dessa jornada inclui os estudos com o
+                        <strong>Curso em Vídeo</strong>, do professor
+                        Gustavo Guanabara, além dos projetos que compartilho
+                        neste portfólio.
+                    </p>
+
+                    <p>
+                        Este espaço acompanha minha evolução e continuará
+                        crescendo com novas tecnologias, linguagens
+                        e experiências.
+                    </p>
+
                 </div>
 
-                <div>
-                    <p>
-                        Atualmente estou estudando <strong>Engenharia de Software</strong>
-                        e construindo minha base em desenvolvimento web.
-                    </p>
+                <div class="about-details">
 
-                    <p>
-                        Este repositório reúne minhas práticas de
-                        <strong>HTML5 e CSS3</strong>, acompanhando os conteúdos
-                        do curso do <strong>Curso em Vídeo</strong>, com o professor
-                        Gustavo Guanabara.
-                    </p>
+                    <div class="journey-card">
+                        <span class="detail-icon" aria-hidden="true">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </span>
 
-                    <p>
-                        Aqui compartilho minha evolução, exercícios e projetos
-                        desenvolvidos durante os estudos. 🚀
-                    </p>
+                        <div>
+                            <h3>Formação</h3>
+                            <p>Engenharia de Software</p>
+                            <span class="detail-caption">Em andamento</span>
+                        </div>
+                    </div>
+
+                    <div class="journey-card">
+                        <span class="detail-icon" aria-hidden="true">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </span>
+
+                        <div>
+                            <h3>Aprendizado na prática</h3>
+                            <p>
+                                Estudos, exercícios e desenvolvimento
+                                de projetos.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="journey-card">
+                        <span class="detail-icon" aria-hidden="true">
+                            <i class="fa-solid fa-seedling"></i>
+                        </span>
+
+                        <div>
+                            <h3>Evolução contínua</h3>
+                            <p>
+                                Construindo uma base para explorar
+                                novos desafios.
+                            </p>
+                        </div>
+                    </div>
+
                 </div>
 
             </div>
 
         </section>
 
+        <!-- =========================
+             CONHECIMENTOS
+        ========================== -->
+        <section
+            class="skills-section section"
+            aria-labelledby="skills-title"
+        >
 
-        <!-- Tecnologias -->
-        <section id="tecnologias" class="section">
+            <div class="container">
 
-            <p class="section-tag">02 • TECNOLOGIAS</p>
+                <header class="section-header">
 
-            <h2>O que estou estudando</h2>
+                    <div>
+                        <p class="eyebrow">03 — Conhecimentos</p>
 
-            <div class="tech-grid">
+                        <h2 id="skills-title">
+                            Minha base,
+                            <span class="accent">em construção.</span>
+                        </h2>
+                    </div>
 
-                <div class="tech-card">
-                    <i class="fa-brands fa-html5"></i>
-                    <h3>HTML5</h3>
-                    <p>
-                        Estruturação semântica e organização de páginas web.
+                    <p class="section-description">
+                        Tecnologias e ferramentas presentes nos meus
+                        estudos e projetos até aqui.
                     </p>
-                </div>
 
-                <div class="tech-card">
-                    <i class="fa-brands fa-css3-alt"></i>
-                    <h3>CSS3</h3>
-                    <p>
-                        Estilização, layouts, responsividade e design.
-                    </p>
-                </div>
+                </header>
 
-                <div class="tech-card">
-                    <i class="fa-solid fa-mobile-screen"></i>
-                    <h3>Responsividade</h3>
-                    <p>
-                        Desenvolvimento de páginas adaptáveis a diferentes telas.
-                    </p>
-                </div>
+                <ul class="skills-grid">
+
+                    <li class="skill-card">
+                        <i
+                            class="fa-brands fa-html5"
+                            aria-hidden="true"
+                        ></i>
+
+                        <h3>HTML</h3>
+
+                        <p>
+                            Estrutura semântica e organização
+                            de conteúdo.
+                        </p>
+                    </li>
+
+                    <li class="skill-card">
+                        <i
+                            class="fa-brands fa-css3-alt"
+                            aria-hidden="true"
+                        ></i>
+
+                        <h3>CSS</h3>
+
+                        <p>
+                            Estilização, layouts e adaptação
+                            a diferentes telas.
+                        </p>
+                    </li>
+
+                    <li class="skill-card">
+                        <i
+                            class="fa-brands fa-js"
+                            aria-hidden="true"
+                        ></i>
+
+                        <h3>JavaScript</h3>
+
+                        <p>
+                            Aprendizado aplicado a animações
+                            e interações.
+                        </p>
+                    </li>
+
+                    <li class="skill-card">
+                        <i
+                            class="fa-brands fa-github"
+                            aria-hidden="true"
+                        ></i>
+
+                        <h3>GitHub</h3>
+
+                        <p>
+                            Compartilhamento de projetos
+                            e acompanhamento dos estudos.
+                        </p>
+                    </li>
+
+                </ul>
 
             </div>
 
         </section>
 
+        <!-- =========================
+             CONTATO
+        ========================== -->
+        <section
+            class="contact-section section"
+            id="contato"
+            aria-labelledby="contact-title"
+        >
 
-        <!-- Projetos -->
-        <section id="projetos" class="section">
+            <div class="container">
 
-            <p class="section-tag">03 • PROJETOS</p>
+                <div class="contact-panel">
 
-            <h2>Principais projetos</h2>
+                    <div class="contact-content">
 
-            <p class="section-description">
-                Alguns dos projetos desenvolvidos durante meus estudos.
-            </p>
+                        <p class="eyebrow">04 — Vamos nos conectar</p>
 
+                        <h2 id="contact-title">
+                            Minha próxima ideia começa
+                            <span>com mais aprendizado.</span>
+                        </h2>
 
-            <div class="projects">
+                        <p>
+                            Quer conhecer melhor meus trabalhos?
+                            Acompanhe meus projetos e minha evolução
+                            pelo GitHub.
+                        </p>
 
-                <!-- Projeto 1 -->
-                <article class="project-card">
+                        <a
+                            class="button button-primary"
+                            href="https://github.com/isabelly27santos"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <i
+                                class="fa-brands fa-github"
+                                aria-hidden="true"
+                            ></i>
 
-                    <div class="project-number">
-                        01
+                            Acessar meu GitHub
+
+                            <i
+                                class="fa-solid fa-arrow-up-right-from-square"
+                                aria-hidden="true"
+                            ></i>
+
+                            <span class="sr-only">
+                                (abre em nova aba)
+                            </span>
+                        </a>
+
+                        <!--
+                            Você pode adicionar aqui outros contatos reais,
+                            como LinkedIn e e-mail.
+                        -->
+
                     </div>
 
-                    <div class="project-icon">
-                        <i class="fa-solid fa-user"></i>
+                    <div class="contact-decoration" aria-hidden="true">
+                        <span>&lt;</span>
+                        <span>/</span>
+                        <span>&gt;</span>
                     </div>
 
-                    <h3>Tela de Login BookTime</h3>
+                </div>
 
-                    <p>
-                        Tela de login e cadastro usando HTML e CSS, desenvolvida para praticar estruturação de formulários,
-                        inputs, botões e estilização. Animações feitas com JavaScript.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                        <span>JavaScript</span>
-                        <span>Formulários</span>
-                    </div>
-
-                    <a href="https://isabelly27santos.github.io/HTML-CSS/tela-login/index.html"
-                       class="project-link" target="_blank">
-                        Ver projeto
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </a>
-
-                </article>
-
-
-                <!-- Projeto 2 -->
-                <article class="project-card">
-
-                    <div class="project-number">
-                        02
-                    </div>
-
-                    <div class="project-icon">
-                        <i class="fa-brands fa-android"></i>
-                    </div>
-
-                    <h3>Curiosidades Android</h3>
-
-                    <p>
-                        Site desenvolvido para praticar estrutura HTML,
-                        imagens, vídeos, links, listas e estilização com CSS.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                    </div>
-
-                    <a href="https://isabelly27santos.github.io/HTML-CSS/Modulo-2/desafios/d010/index.html"
-                       class="project-link" target="_blank">
-                        Ver projeto
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </a>
-
-                </article>
-
-
-                <!-- Projeto 3 -->
-                <article class="project-card">
-
-                    <div class="project-number">
-                        03
-                    </div>
-
-                    <div class="project-icon">
-                        <i class="fa-solid fa-mobile"></i>
-                    </div>
-
-                    <h3>Celular Interativo</h3>
-
-                    <p>
-                        Projeto de celular com botões externos e links de redes sociais,
-                        desenvolvido para praticar iframes e estilização
-                        com CSS.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                        <span>iframes</span>
-                    </div>
-
-                    <a href="https://isabelly27santos.github.io/HTML-CSS/Modulo-4/desafios/d015/index.html"
-                       class="project-link" target="_blank">
-                        Ver projeto
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </a>
-
-                </article>
-
-                <!-- Projeto 4 -->
-                <article class="project-card">
-
-                    <div class="project-number">
-                        04
-                    </div>
-
-                    <div class="project-icon">
-                        <i class="fa-regular fa-address-book"></i>
-                    </div>
-
-                    <h3>Tela de Login Simples</h3>
-
-                    <p>
-                        Tela de login simples, desenvolvida para praticar estruturação de formulários,
-                        inputs, botões e estilização com CSS.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                        <span>Tela de Login</span>
-                    </div>
-
-                    <a href="https://isabelly27santos.github.io/HTML-CSS/Modulo-4/desafios/d016/index.html"
-                       class="project-link" target="_blank">
-                        Ver projeto
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </a>
-
-                </article>
-
-
-                <!-- Projeto 5 -->
-                <article class="project-card">
-
-                    <div class="project-number">
-                        05
-                    </div>
-
-                    <div class="project-icon">
-                        <i class="fa-solid fa-scroll"></i>
-                    </div>
-
-                    <h3>Cordel Moderno</h3>
-
-                    <p>
-                        Projeto desenvolvido para praticar efeitos de
-                        background, imagens, fontes e diferentes técnicas
-                        de estilização com CSS.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                    </div>
-
-                    <a href="https://isabelly27santos.github.io/HTML-CSS/Modulo-2/desafios/d012/index.html"
-                       class="project-link" target="_blank">
-                        Ver projeto
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </a>
-
-                </article>
-
-
-                <!-- Projeto 6 -->
-                <article class="project-card">
-
-                    <div class="project-number">
-                        06
-                    </div>
-
-                    <div class="project-icon">
-                        <i class="fa-solid fa-table"></i>
-                    </div>
-
-                    <h3>Tabela: Unidades Federativas</h3>
-
-                    <p>
-                        Projeto de tabela com informações sobre as unidades federativas do Brasil,
-                        desenvolvido para praticar estruturação de tabelas
-                        com CSS.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                        <span>Tabelas</span>
-                    </div>
-
-                    <a href="https://isabelly27santos.github.io/HTML-CSS/Modulo-3/exerc%C3%ADcios/ex023/tabelas03.html"
-                       class="project-link" target="_blank">
-                        Ver projeto
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </a>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- Aprendizado -->
-        <section class="learning">
-
-            <div>
-                <p class="section-tag">04 • EM CONSTRUÇÃO</p>
-
-                <h2>
-                    Cada projeto é um passo
-                    <span>na minha evolução.</span>
-                </h2>
-
-                <p>
-                    Este repositório continuará crescendo conforme avanço
-                    nos meus estudos e desenvolvo novos projetos.
-                </p>
-            </div>
-
-            <div class="learning-icon">
-                &lt;/&gt;
             </div>
 
         </section>
 
     </main>
 
+    <!-- =========================
+         RODAPÉ
+    ========================== -->
+    <footer class="site-footer">
 
-    <!-- Rodapé -->
-    <footer>
+        <div class="container footer-content">
 
-        <p>
-            Desenvolvido por <strong>Isabelly Santos</strong> 💗
-        </p>
+            <div class="footer-brand">
+                <a class="footer-name" href="#inicio">
+                    Isabelly Santos<span class="accent">.</span>
+                </a>
 
-        <p>
-            HTML5 • CSS3 • Em constante aprendizado 🚀
-        </p>
+                <p>
+                    Construindo minha trajetória, um projeto de cada vez.
+                </p>
+            </div>
+
+            <div class="footer-links">
+
+                <a
+                    href="https://github.com/isabelly27santos"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    GitHub
+
+                    <i
+                        class="fa-solid fa-arrow-up-right-from-square"
+                        aria-hidden="true"
+                    ></i>
+
+                    <span class="sr-only">
+                        (abre em nova aba)
+                    </span>
+                </a>
+
+                <a class="back-to-top" href="#inicio">
+                    Voltar ao início
+
+                    <i
+                        class="fa-solid fa-arrow-up"
+                        aria-hidden="true"
+                    ></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <p>Portfólio pessoal de Isabelly Santos.</p>
+            <p>Desenvolvimento e aprendizado contínuo.</p>
+        </div>
+
     </footer>
 
 </body>
+
 </html>
